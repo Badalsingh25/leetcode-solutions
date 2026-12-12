@@ -2,9 +2,11 @@ class Solution {
     public int[] sortedSquares(int[] nums) {
 
         int[] result = new int[nums.length];
-        int left = 0, right = nums.length - 1, pos = nums.length - 1;
+        int pos = result.length - 1;
 
-        for (int i = 0; i < nums.length; i++) {
+        int left = 0, right = nums.length - 1;
+
+        while (left <= right) {
             int leftSquare = nums[left] * nums[left];
             int rightSquare = nums[right] * nums[right];
 
