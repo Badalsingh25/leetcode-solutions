@@ -10,8 +10,8 @@ class Solution {
             count[s.charAt(i) - 'a']++;
             count[t.charAt(i) - 'a']--;
         }
-        for (int num : count) {
-            if (num != 0)
+        for (int val : count) {
+            if (val != 0)
                 return false;
         }
         return true;
