@@ -3,15 +3,15 @@ class Solution {
 
         Deque<Character> stack = new ArrayDeque<>();
 
-        for (char c : s.toCharArray()) {
-            if (c == '(')
+        for (int i = 0; i < s.length(); i++) {
+            if (s.charAt(i) == '(')
                 stack.push(')');
-            else if (c == '[')
+            else if (s.charAt(i) == '[')
                 stack.push(']');
-            else if (c == '{')
+            else if (s.charAt(i) == '{')
                 stack.push('}');
             else {
-                if (stack.isEmpty() || c != stack.pop()) {
+                if (stack.isEmpty() || s.charAt(i) != stack.pop()) {
                     return false;
                 }
             }
