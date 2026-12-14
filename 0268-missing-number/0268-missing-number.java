@@ -1,13 +1,13 @@
 class Solution {
     public int missingNumber(int[] nums) {
 
-        int arraySum = 0, n = nums.length;
+        int totalSum = 0, arraySum = 0;
+        int n = nums.length;
+        totalSum = n * (n + 1) / 2;
 
-        for(int num : nums){
-            arraySum += num;
+        for (int val : nums) {
+            arraySum += val;
         }
-        int total = n * (n + 1) / 2;
-
-        return total - arraySum;
+        return totalSum - arraySum;
     }
 }
