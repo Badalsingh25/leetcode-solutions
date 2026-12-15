@@ -3,7 +3,7 @@ class Solution {
 
         if(num == 1) return true;
 
-        int low = 2, high = num / 2;
+        int low = 1, high = num / 2;
 
         while (low <= high) {
             int mid = low + (high - low) / 2;
