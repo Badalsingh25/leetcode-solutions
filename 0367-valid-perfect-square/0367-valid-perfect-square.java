@@ -1,7 +1,10 @@
 class Solution {
     public boolean isPerfectSquare(int num) {
 
-        if(num == 1) return true;
+        if (num < 0)
+            return false;
+        if (num == 0 || num == 1)
+            return true;
 
         int low = 1, high = num / 2;
 
