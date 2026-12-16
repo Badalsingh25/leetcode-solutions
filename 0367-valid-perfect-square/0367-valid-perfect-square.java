@@ -11,7 +11,7 @@ class Solution {
         while (low <= high) {
             int mid = low + (high - low) / 2;
 
-            if (mid == num / mid && num % mid == 0)
+            if (mid == num / mid & num % mid == 0)
                 return true;
             else if (mid < num / mid)
                 low = mid + 1;
