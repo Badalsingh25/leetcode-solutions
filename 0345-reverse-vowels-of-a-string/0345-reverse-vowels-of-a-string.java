@@ -6,6 +6,7 @@ class Solution {
         int left = 0, right = arr.length - 1;
 
         while(left < right){
+            
             while(left < right && !isVowel(arr[left])) left++;
             while(left < right && !isVowel(arr[right])) right--;
 
